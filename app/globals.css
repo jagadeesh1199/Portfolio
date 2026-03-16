@@ -130,3 +130,33 @@ body {
 .timeline-line {
   background: linear-gradient(180deg, var(--accent) 0%, transparent 100%);
 }
+
+/* Light mode overrides */
+html.light-mode {
+  --midnight: #f0f4f8;
+  --deep-blue: #e2e8f0;
+}
+
+html.light-mode body {
+  background-color: #f0f4f8;
+  color: #0f172a;
+}
+
+html.light-mode .glass {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+html.light-mode .text-slate-400 { color: #475569; }
+html.light-mode .text-slate-300 { color: #334155; }
+html.light-mode .text-slate-500 { color: #64748b; }
+html.light-mode .text-white { color: #0f172a; }
+html.light-mode .bg-white\/5 { background: rgba(0,0,0,0.04); }
+html.light-mode .border-white\/5 { border-color: rgba(0,0,0,0.06); }
+html.light-mode .border-white\/10 { border-color: rgba(0,0,0,0.1); }
+html.light-mode .grid-pattern {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
